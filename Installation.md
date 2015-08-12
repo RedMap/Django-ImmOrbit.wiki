@@ -14,7 +14,7 @@ Add 'rest_framework' to your <INSTALLED_APPS> setting.
 ````
 INSTALLED_APPS = (
     ...
-    'Django-ImmOrbit',
+    'ImmOrbit',
     'rest_framework',
 )
 ````
