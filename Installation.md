@@ -4,7 +4,7 @@ Install using pip, including any optional packages you want...
 
 ````
 pip install djangorestframework
-pip install Django-ImmOrbit
+git clone git@github.com:RedMap/Django-ImmOrbit.git
 pip install markdown       # Markdown support for the browsable API.
 pip install django-filter  # Filtering support
 ````
